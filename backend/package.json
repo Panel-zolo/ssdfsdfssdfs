@@ -1,0 +1,13 @@
+{
+  "name": "cryptopay-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CryptoPay demo wallet backend: Telegram initData auth, shared balances, admin issue API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.5"
+  }
+}
